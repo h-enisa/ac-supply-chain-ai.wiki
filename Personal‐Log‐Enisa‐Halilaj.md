@@ -3,6 +3,33 @@
 **Role:** Team Leader — project coordination, task delegation, milestone tracking, helping any team member when stuck · Repo Master — GitHub repository management, branch protection, code review, CI configuration · Documentation — README, diagrams, submission packaging
 
 ---
+## Week 5 — 2025-05-05
+
+This week started with reviewing the professor's feedback from the Week 4 submission. I went through all comments carefully and shared a summary with the team during our online meeting, making sure everyone understood which areas needed improvement and what new features we agreed to add. The two biggest additions are the Delay Prediction module and the Route Optimizer — both new AI features that Alesia Gjeta will build. My main job this week was to open GitHub issues for each new feature so that every task has a clear owner and description before anyone starts coding.
+
+I updated the README to reflect the expanded scope of the project — adding sections for the two new AI modules, the ETL Pipeline page, the Orders page, and the User Management page. I also updated the navigation documentation so it matches the new sidebar structure that Alesia Palloshi will be implementing. On the repository side, I reviewed and merged two open PRs from last week that were still pending, and cleaned up stale branches that were no longer needed.
+
+**Tech explored:** GitHub Issues workflow, README documentation for expanded system scope, branch cleanup, team coordination for parallel feature development
+
+**Code:** `main` branch — `README.md`, `.github/`, `docs/`
+
+---
+
+## Research Log 5
+
+### Repository Coordination and Feature Planning
+
+**Date:** 09.05.2025
+
+**What I built:** Updated README covering all new modules (Delay Prediction, Route Optimizer, ETL Pipeline, Orders, User Management). GitHub issues opened for each feature with clear descriptions and assignees.
+
+**What worked:** Opening GitHub issues before development started meant everyone knew exactly what they were building before writing any code. This prevented the kind of integration mismatches we had in Week 3.
+
+**What didn't:** The online meeting format made it slightly harder to do real-time code reviews compared to being in the same room. We compensated by being more detailed in PR descriptions.
+
+**Key finding:** Good issue tracking at the start of a sprint saves more time than it costs. Writing a clear issue description forces you to think through the feature before building it.
+
+**Code:** `main` branch — `README.md`, `docs/`, `.github/ISSUE_TEMPLATE`
 
 ## Week 4 — 2025-04-28
 

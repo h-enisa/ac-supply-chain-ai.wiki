@@ -3,6 +3,33 @@
 **Role:** Database Design — PostgreSQL schema design, entity relationships, constraints, and indexing · ORM Models — SQLAlchemy model definitions mapping to all database tables · Data Seeding — realistic test data generation including anomalous orders for the ML pipeline
 
 ---
+## Week 5 — 2025-05-05
+
+This week I focused on extending the database layer to support the new features the team decided to build. The Orders page needs richer order data than what was in the original schema — specifically the `origin` city and country, `branch` number, `estimated_days`, and a more detailed `status` field. I reviewed the existing `Order` model and `seed_db.py` to understand what changes were needed without breaking the anomaly detection pipeline, which relies on the `order_id` pattern.
+
+I added the new fields to the `Order` model and updated `seed_db.py` to include realistic European origin cities (Munich, Amsterdam, Milan, Istanbul, Athens) and branch numbers (1–6, representing the six Albanian branches). I also made sure the ANOM-prefixed orders in the seed data have appropriately unusual values — very high quantities, very low revenue — so they stand out clearly in the Orders table with HIGH delay risk badges. Alongside this I started helping Alesia Palloshi with the data layer for the ETL Pipeline page, explaining how the pipeline reads from the database and what fields the UI needs to display.
+
+**Tech explored:** SQLAlchemy model extension without breaking existing constraints, seed data design for realistic EU import orders, ETL pipeline data layer explanation
+
+**Code:** `feature/orders-db` branch — `backend/models.py`, `backend/seed_db.py`
+
+---
+
+## Research Log 5
+
+### Schema Extension and Seed Data for Orders
+
+**Date:** 12.05.2025
+
+**What I built:** Extended `Order` model with `origin`, `branch`, `estimated_days` fields. Updated `seed_db.py` with 15 realistic EU import orders from 5 origin cities and 6 Albanian branches. ANOM orders retain anomalous characteristics.
+
+**What worked:** Adding nullable fields with defaults meant the migration could run on the existing database without requiring a full reset. The seed data now produces a realistic-looking Orders page with a mix of DELIVERED, PROCESSING, IN_TRANSIT, and DELAYED statuses.
+
+**What didn't:** The first attempt at the seed data had all orders from the same origin city, which looked unrealistic. It took a second pass to distribute origins across Munich, Amsterdam, Milan, Istanbul, and Athens.
+
+**Key finding:** Seed data quality directly affects how convincing the demo looks. Spending time on realistic data distribution is worth it — reviewers notice when everything looks uniform.
+
+**Code:** `feature/orders-db` branch — `backend/models.py`, `backend/seed_db.py`
 
 ## Week 4 — 2025-04-28
 

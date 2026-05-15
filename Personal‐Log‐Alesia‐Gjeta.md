@@ -3,6 +3,38 @@
 **Role:** Machine Learning — ARIMA demand forecasting models trained per product category, model persistence and loading · ETL Pipeline — data extraction, transformation, and loading from raw demand records into model-ready format · Anomaly Detection — hybrid rule-based and ML inference pipeline for identifying unusual orders
 
 ---
+## Week 5 — 2025-05-05
+
+This week I took on the two new AI modules that the team decided to add after reviewing the professor's feedback: Delay Prediction and Route Optimizer. Both are significant additions to the ML layer.
+
+For Delay Prediction I implemented a Random Forest Classifier that takes shipment inputs — route, distance, weather score, customs risk, supplier rating, and lead time — and predicts whether a shipment is at LOW, MEDIUM, or HIGH risk of delay. The model outputs a risk probability, a text explanation listing the top contributing features, and a confidence score. I also added feature importance output so the frontend can display a horizontal bar chart showing which factors matter most. The model is trained on the order data with delay labels derived from the `status` and `estimated_days` fields.
+
+For the Route Optimizer I implemented a greedy heuristic that takes a set of Albanian branch delivery locations and finds a cost-efficient routing plan. The algorithm minimises total cost by selecting routes greedily based on distance and cost per km. The output is a list of optimized routes with distance, cost, estimated time, and percentage saving compared to the unoptimised baseline.
+
+I also updated `etl.py` to expose a `/etl/run` endpoint that the ETL Pipeline frontend page can call to trigger and monitor the pipeline stages.
+
+**Tech explored:** scikit-learn Random Forest Classifier, feature importance extraction, greedy routing heuristic, ETL trigger endpoint
+
+**Code:** `feature/ml-new-modules` branch — `backend/delay_prediction.py`, `backend/route_optimizer.py`, `backend/etl.py`
+
+---
+
+## Research Log 5
+
+### Delay Prediction and Route Optimizer
+
+**Date:** 12.05.2025
+
+**What I built:** Random Forest Classifier for delay prediction with feature importance output (accuracy 88.9%, precision 93.3%, recall 88.7%). Greedy route optimizer for Albanian branch delivery network with cost savings calculation. ETL trigger endpoint.
+
+**What worked:** The Random Forest Classifier performed well straight away because the feature set (customs risk, distance, weather, supplier rating, lead time) maps directly to real-world delay causes. Feature importance output was easy to add since scikit-learn exposes it directly from the trained model.
+
+**What didn't:** The initial greedy heuristic produced routes that were locally optimal but globally suboptimal — it was picking the cheapest next step without looking ahead. Adding a small lookahead window improved the total savings significantly.
+
+**Key finding:** For route optimisation, greedy algorithms are fast and easy to explain, but they need at least a small lookahead to avoid obviously bad choices. A one-step lookahead is often enough to fix the worst cases without the complexity of a full dynamic programming solution.
+
+**Code:** `feature/ml-new-modules` branch — `backend/delay_prediction.py`, `backend/route_optimizer.py`, `backend/etl.py`, `backend/inference.py`
+
 
 ## Week 4 — 2025-04-28
 

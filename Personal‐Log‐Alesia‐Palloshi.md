@@ -3,6 +3,36 @@
 **Role:** Frontend Development — HTML/JS pages for all system views, Chart.js data visualisations, API integration with the backend · Tester — manual QA across all user flows, bug reporting and verification
 
 ---
+## Week 5 — 2025-05-05
+
+This week I worked on two new frontend pages: the ETL Pipeline page and the Orders page. I also continued improving the overall UI consistency across all existing pages based on the professor's feedback.
+
+For the ETL Pipeline page I designed a two-column layout — pipeline stages on the left with numbered icons and DONE badges, and run statistics plus a console output panel on the right. The console output is styled to look like a real terminal: dark background, green `[OK]` lines, lighter `[IN]` lines. For the Orders page I built a sortable table matching the existing Inventory page style, with coloured status badges (DELIVERED in green, PROCESSING in amber, IN_TRANSIT in blue, DELAYED in red) and delay risk badges (LOW/MEDIUM/HIGH). I also added a status filter dropdown at the top right.
+
+One thing I worked hard on this week was UI consistency — making sure the topbar, sidebar active state, badge colours, and font sizes are the same across all pages. Previously each page was slightly different because they were built at different times. I went through all six existing pages and standardised them.
+
+**Tech explored:** Frontend terminal-style console UI, badge colour system standardisation, dropdown filter component, multi-page UI consistency review
+
+**Code:** `feature/frontend-new-pages` branch — `frontend/etl.html`, `frontend/orders.html`, `frontend/js/api.js`
+
+---
+
+## Research Log 5
+
+### ETL Pipeline UI and Orders Table
+
+**Date:** 12.05.2025
+
+**What I built:** ETL Pipeline page with stage list, run statistics (records, null rate, duration), and terminal-style console output. Orders page with full table, status/risk badges, and status filter dropdown. UI consistency pass across all 6 existing pages.
+
+**What worked:** The terminal-style console on the ETL page was a good design choice — it makes the page feel technical and accurate, which matches what the ETL pipeline actually does. Using a dark background with monospace font immediately communicates "system output" to the viewer.
+
+**What didn't:** Standardising the UI across all pages took longer than expected because some pages had inline styles instead of using the shared CSS. Going forward all styles should go in a shared stylesheet.
+
+**Key finding:** UI consistency matters more than any individual page's design. When all pages look like they belong to the same system, the whole product feels more polished and professional.
+
+**Code:** `feature/frontend-new-pages` branch — `frontend/etl.html`, `frontend/orders.html`, `frontend/js/api.js`, `frontend/style.css`
+
 
 ## Week 4 — 2025-04-28
 

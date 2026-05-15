@@ -3,6 +3,33 @@
 **Role:** Backend Development — FastAPI application entrypoint, route registration, API endpoint implementation · Authentication — JWT token generation, password hashing, login and register endpoints, auth middleware for protected routes
 
 ---
+## Week 5 — 2025-05-05
+
+This week's main focus was planning and beginning work on two new pages: the Orders page and the User Management page. After reviewing the professor's feedback, it was clear the system needed better visibility into order data — not just products and inventory — so I started designing the API endpoints that would feed the Orders table with live data including order reference, origin, branch, value, estimated delivery days, status, and delay risk.
+
+For the Orders endpoint I had to think carefully about how to expose the ANOM-prefixed orders alongside regular orders, since the frontend needs to distinguish them visually (HIGH delay risk badge). I also started planning the User Management endpoint — this one needs to be admin-only, so I extended the existing role-checking middleware to support an `admin_required` dependency that any route can use. I drafted the route structure and schemas for both pages and shared them with Alesia Palloshi so she could start planning the frontend before the backend was fully built.
+
+**Tech explored:** FastAPI admin-only route guards, order data endpoint design, cross-page API contract alignment with frontend
+
+**Code:** `feature/orders-users` branch — `backend/main.py`, `backend/schemas.py`, `backend/auth.py`
+
+---
+
+## Research Log 5
+
+### Orders API and User Management Endpoints
+
+**Date:** 12.05.2025
+
+**What I built:** Designed and began implementing `/orders/` endpoint returning all orders with status and delay risk. Designed `/users/` admin-only endpoint with deactivate action. Extended `auth.py` with `admin_required` dependency.
+
+**What worked:** Sharing the API schema with Alesia Palloshi early meant she could start building the frontend table before the backend was complete. This parallel development saved a full day.
+
+**What didn't:** The admin-only middleware needed more thought than expected — the existing JWT middleware only checked that a token was valid, not the role inside it. Extending it required careful handling to avoid breaking existing routes.
+
+**Key finding:** Designing your API contract (schema + response format) before writing the implementation is worth the upfront time. It allows frontend and backend to develop in parallel without waiting on each other.
+
+**Code:** `feature/orders-users` branch — `backend/main.py`, `backend/schemas.py`, `backend/auth.py`
 
 ## Week 4 — 2025-04-28
 

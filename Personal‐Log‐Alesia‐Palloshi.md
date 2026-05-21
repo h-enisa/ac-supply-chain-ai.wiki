@@ -3,6 +3,13 @@
 **Role:** Frontend Development — HTML/JS pages for all system views, Chart.js data visualisations, API integration with the backend · Tester — manual QA across all user flows, bug reporting and verification
 
 ---
+## Week 6 — 2026-05-18
+
+
+This week I built the AI Agent section in `index.html` and the public customer portal in `customer.html`. The Agent section includes a thinking animation on load, recommendation cards with priority score bars and color coding, reasoning toggles, supplier comparison tables, agent memory (localStorage), and Purchase Order PDF generation on reorder approval. I also built the floating chat widget — AC logo button at bottom right with no background circle, proactive alert badge, voice input via Web Speech API, and inline action buttons that navigate to relevant dashboard sections. For `customer.html` I built the complete public page with a navy hero, search bar, category filters, product cards with per-branch stock, and silent search logging to the backend.
+
+**Tech explored:** CSS custom properties, Web Speech API, localStorage persistence, dynamic HTML with template literals, CSS transitions, window.open for PDF preview
+---
 ## Week 5 — 2025-05-05
 
 This week I worked on two new frontend pages: the ETL Pipeline page and the Orders page. I also continued improving the overall UI consistency across all existing pages based on the professor's feedback.

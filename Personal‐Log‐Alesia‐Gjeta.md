@@ -3,6 +3,13 @@
 **Role:** Machine Learning — ARIMA demand forecasting models trained per product category, model persistence and loading · ETL Pipeline — data extraction, transformation, and loading from raw demand records into model-ready format · Anomaly Detection — hybrid rule-based and ML inference pipeline for identifying unusual orders
 
 ---
+## Week 6 — 2026-05-18
+
+This week I implemented the entire AI Agent backend in `ml.py`. The core was `/agent/recommendations` — it scans inventory, reads customer search logs, and compares prices against competitors to generate reorder, reprice, and promote recommendations. Each recommendation carries a 0-100 priority score computed from four signals: stock ratio vs reorder point (40pts), days until stockout (15pts), customer search demand (25pts), and competitor price gap (20pts). Every recommendation also includes a step-by-step reasoning chain. I also built `/agent/supplier-compare` ranking all suppliers by a combined performance score, `/agent/proactive-alerts` for the floating chat badge, `/agent/demand-gaps`, `/agent/price-intelligence`, `/agent/chat` with full intent routing across 10+ query types, and `/reorder-alerts` with per-branch scanning. Enisa caught a branch detection bug during testing — "stocks in Berat" was hitting the generic stock handler — and I fixed it by moving branch detection to the top of the intent chain.
+
+**Tech explored:** Priority scoring algorithms, intent-based NLP routing, SQLAlchemy aggregation queries, chain-of-thought reasoning generation
+---
+
 ## Week 5 — 2025-05-05
 
 This week I took on the two new AI modules that the team decided to add after reviewing the professor's feedback: Delay Prediction and Route Optimizer. Both are significant additions to the ML layer.

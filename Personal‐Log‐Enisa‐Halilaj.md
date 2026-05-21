@@ -3,6 +3,12 @@
 **Role:** Team Leader — project coordination, task delegation, milestone tracking, helping any team member when stuck · Repo Master — GitHub repository management, branch protection, code review, CI configuration · Documentation — README, diagrams, submission packaging
 
 ---
+## Week 6 — 2026-05-18
+This week I handled repository coordination and took ownership of the public-facing API endpoints. I added two endpoints to `inventory.py`: `/public/products` which returns live product availability across all 6 branches without authentication, and `/public/log-search` which logs customer searches to the SearchLog table. I updated `router.py` to register the public_router alongside the protected routes. I also coordinated with Alesia Gjeta on the AI Agent design, reviewed the agent chat endpoint, and helped debug the branch detection ordering issue where queries like "stocks in Berat" were hitting the wrong intent handler.
+
+**Tech explored:** FastAPI public routers without auth dependency, SQLAlchemy inventory joins, intent-based NLP routing ordering, GitHub conflict resolution
+---
+
 ## Week 5 — 2025-05-05
 
 This week started with reviewing the professor's feedback from the Week 4 submission. I went through all comments carefully and shared a summary with the team during our online meeting, making sure everyone understood which areas needed improvement and what new features we agreed to add. The two biggest additions are the Delay Prediction module and the Route Optimizer — both new AI features that Alesia Gjeta will build. My main job this week was to open GitHub issues for each new feature so that every task has a clear owner and description before anyone starts coding.

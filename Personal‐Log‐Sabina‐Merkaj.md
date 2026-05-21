@@ -3,6 +3,13 @@
 **Role:** Database Design — PostgreSQL schema design, entity relationships, constraints, and indexing · ORM Models — SQLAlchemy model definitions mapping to all database tables · Data Seeding — realistic test data generation including anomalous orders for the ML pipeline
 
 ---
+## Week 6 — 2026-05-18
+
+This week I extended the database schema in `models.py` to support the new AI Agent and customer portal features. I added three new SQLAlchemy models: `SearchLog` to capture customer search queries with stockout flags, `CompetitorPrice` to store price comparison data, and `AgentRecommendation` to persist agent-generated outputs. I ran `Base.metadata.create_all` to create the new tables without dropping any existing data, then verified the table structure and tested inserting sample records.
+
+**Tech explored:** SQLAlchemy model extension without data loss, `Base.metadata.create_all` behavior, PostgreSQL table inspection, Boolean columns in SQLAlchemy
+---
+
 ## Week 5 — 2025-05-05
 
 This week I focused on extending the database layer to support the new features the team decided to build. The Orders page needs richer order data than what was in the original schema — specifically the `origin` city and country, `branch` number, `estimated_days`, and a more detailed `status` field. I reviewed the existing `Order` model and `seed_db.py` to understand what changes were needed without breaking the anomaly detection pipeline, which relies on the `order_id` pattern.

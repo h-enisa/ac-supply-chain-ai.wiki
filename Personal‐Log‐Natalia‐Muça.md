@@ -3,6 +3,12 @@
 **Role:** Backend Development — FastAPI application entrypoint, route registration, API endpoint implementation · Authentication — JWT token generation, password hashing, login and register endpoints, auth middleware for protected routes
 
 ---
+## Week 6 — 2026-05-18
+
+This week I focused on keeping the authentication system stable as new features were added by the rest of the team. I tested the full auth flow end-to-end — registration, login, JWT token storage, token expiry handling, and the 401 redirect — confirming everything worked correctly with the new public routes Enisa added. I also verified that the role field (admin/viewer) was returned correctly in the login response and that the User Management section was showing only for admin accounts. I coordinated with Enisa on router.py to ensure the auth routes coexisted cleanly with the new public routes.
+
+**Tech explored:** JWT token lifecycle, FastAPI dependency injection, role-based access in localStorage, SQLAlchemy session handling on schema changes
+---
 ## Week 5 — 2025-05-05
 
 This week's main focus was planning and beginning work on two new pages: the Orders page and the User Management page. After reviewing the professor's feedback, it was clear the system needed better visibility into order data — not just products and inventory — so I started designing the API endpoints that would feed the Orders table with live data including order reference, origin, branch, value, estimated delivery days, status, and delay risk.

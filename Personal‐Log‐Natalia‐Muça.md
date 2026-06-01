@@ -3,6 +3,10 @@
 **Role:** Backend Development — FastAPI application entrypoint, route registration, API endpoint implementation · Authentication — JWT token generation, password hashing, login and register endpoints, auth middleware for protected routes
 
 ---
+
+In Week 7, I finalized the authentication module by addressing JWT token refresh edge cases that were identified during integration testing. I added handling for expired token scenarios and ensured that protected endpoints return clear error responses when authorization fails. I also wrote additional tests for the login, logout, and token refresh endpoints to improve coverage before the final submission. After completing the code, I pushed my changes to my feature branch and submitted my personal wiki log documenting the work done across all phases of the project, including the challenges faced with token validation and how they were resolved.
+
+---
 ## Week 6 — 2026-05-18
 
 This week I focused on keeping the authentication system stable as new features were added by the rest of the team. I tested the full auth flow end-to-end — registration, login, JWT token storage, token expiry handling, and the 401 redirect — confirming everything worked correctly with the new public routes Enisa added. I also verified that the role field (admin/viewer) was returned correctly in the login response and that the User Management section was showing only for admin accounts. I coordinated with Enisa on router.py to ensure the auth routes coexisted cleanly with the new public routes.

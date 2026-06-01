@@ -3,6 +3,10 @@
 **Role:** Team Leader — project coordination, task delegation, milestone tracking, helping any team member when stuck · Repo Master — GitHub repository management, branch protection, code review, CI configuration · Documentation — README, diagrams, submission packaging
 
 ---
+
+During Week 7, I focused on finalizing the repository for submission. I reviewed all open pull requests from each team member and performed the final merge of feature branches into main, resolving minor conflicts along the way. I updated the README with the complete project description, setup instructions, and a summary of all implemented features. I also completed the GitHub wiki, ensuring all pages were consistent and properly linked. Additionally, I coordinated with the rest of the team to confirm that all personal wiki logs were pushed before the deadline and that the repo was in a clean, submission-ready state.
+
+---
 ## Week 6 — 2026-05-18
 This week I handled repository coordination and took ownership of the public-facing API endpoints. I added two endpoints to `inventory.py`: `/public/products` which returns live product availability across all 6 branches without authentication, and `/public/log-search` which logs customer searches to the SearchLog table. I updated `router.py` to register the public_router alongside the protected routes. I also coordinated with Alesia Gjeta on the AI Agent design, reviewed the agent chat endpoint, and helped debug the branch detection ordering issue where queries like "stocks in Berat" were hitting the wrong intent handler.
 

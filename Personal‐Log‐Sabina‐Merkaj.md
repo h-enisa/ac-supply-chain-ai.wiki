@@ -3,6 +3,11 @@
 **Role:** Database Design — PostgreSQL schema design, entity relationships, constraints, and indexing · ORM Models — SQLAlchemy model definitions mapping to all database tables · Data Seeding — realistic test data generation including anomalous orders for the ML pipeline
 
 ---
+
+This week I completed the final validation of the database schema, confirming that all foreign key relationships and constraints were correctly defined in models.py. I added three additional seed records to seed_db.py to improve the training data coverage for the ML models, including one extra anomalous order entry to strengthen the anomaly detection testing. I verified that all seeded data ran cleanly against the updated schema without errors. I also wrote my personal wiki log summarizing my contributions to the database design and seeding across all project phases, and pushed all final changes to my feature branch for the team leader to review and merge.
+
+---
+
 ## Week 6 — 2026-05-18
 
 This week I extended the database schema in `models.py` to support the new AI Agent and customer portal features. I added three new SQLAlchemy models: `SearchLog` to capture customer search queries with stockout flags, `CompetitorPrice` to store price comparison data, and `AgentRecommendation` to persist agent-generated outputs. I ran `Base.metadata.create_all` to create the new tables without dropping any existing data, then verified the table structure and tested inserting sample records.

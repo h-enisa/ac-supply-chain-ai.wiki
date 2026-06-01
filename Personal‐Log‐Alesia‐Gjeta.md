@@ -3,7 +3,9 @@
 **Role:** Machine Learning — ARIMA demand forecasting models trained per product category, model persistence and loading · ETL Pipeline — data extraction, transformation, and loading from raw demand records into model-ready format · Anomaly Detection — hybrid rule-based and ML inference pipeline for identifying unusual orders
 
 ---
+
 During Week 7, I retrained the ARIMA forecasting models using the updated seed data provided by Sabina, which improved per-category demand prediction accuracy. I ran a full evaluation of the models and documented the performance metrics in the wiki. I also reviewed the anomaly detection logic in inference.py to confirm that the hybrid rule-based approach was functioning correctly with the latest data, and made a minor threshold adjustment for the electronics category based on the new records. All AI Agent endpoints in ml.py were tested end-to-end — including priority scoring, supplier comparison, and proactive alerts — and confirmed working before the final merge. I pushed my branch and completed my personal wiki log for the full project.
+
 ---
 
 ## Week 6 — 2026-05-18

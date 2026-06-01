@@ -3,6 +3,11 @@
 **Role:** Frontend Development — HTML/JS pages for all system views, Chart.js data visualisations, API integration with the backend · Tester — manual QA across all user flows, bug reporting and verification
 
 ---
+
+For Week 7, I completed the final round of QA testing across the full frontend, testing all pages in both Chrome and Firefox to catch any remaining layout or functionality issues. I fixed a responsiveness bug on the customer portal (customer.html) and resolved a Chart.js rendering issue on the dashboard that appeared on smaller screen sizes. I also polished the floating chat widget styling to ensure consistent alignment across viewports. Once all fixes were applied and verified, I marked both index.html and customer.html as feature-complete. I then prepared a demo walkthrough script covering all 12 UI pages for the final project presentation and submitted my personal wiki log documenting all frontend contributions.
+
+---
+
 ## Week 6 — 2026-05-18
 
 

@@ -4,6 +4,10 @@
 
 ---
 
+The Week 8 meeting was held in person at the university library and served as our final preparation before submission. I led the full UI walkthrough during the demo rehearsal, presenting all 12 pages of the system starting from the login screen through the customer portal, dashboard, inventory views, and AI agent interface. I had completed all QA sign-offs in the previous week, so this session was focused entirely on delivery and presentation flow. I made sure every page loaded correctly in the demo environment and that all Chart.js visualizations rendered as expected. Presenting the frontend in person to the full team and seeing everything work together was a great way to close out the project.
+
+---
+
 For Week 7, I completed the final round of QA testing across the full frontend, testing all pages in both Chrome and Firefox to catch any remaining layout or functionality issues. I fixed a responsiveness bug on the customer portal (customer.html) and resolved a Chart.js rendering issue on the dashboard that appeared on smaller screen sizes. I also polished the floating chat widget styling to ensure consistent alignment across viewports. Once all fixes were applied and verified, I marked both index.html and customer.html as feature-complete. I then prepared a demo walkthrough script covering all 12 UI pages for the final project presentation and submitted my personal wiki log documenting all frontend contributions.
 
 ---

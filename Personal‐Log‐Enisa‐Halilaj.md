@@ -4,6 +4,10 @@
 
 ---
 
+During Week 8, the final meeting, I led the team through the project submission checklist to ensure every deliverable was accounted for and correctly uploaded to the repository. I performed a final inspection of the main branch, confirmed all merges were clean, and submitted the GitHub repository link for grading. I also prepared and delivered the project overview and system architecture section of the live demo, walking the faculty through the overall structure, branch strategy, and documentation. Organizing this final in-person session at the university library allowed me to make sure every team member was aligned and confident before submission, and I am proud of the result we achieved as a team.
+
+---
+
 During Week 7, I focused on finalizing the repository for submission. I reviewed all open pull requests from each team member and performed the final merge of feature branches into main, resolving minor conflicts along the way. I updated the README with the complete project description, setup instructions, and a summary of all implemented features. I also completed the GitHub wiki, ensuring all pages were consistent and properly linked. Additionally, I coordinated with the rest of the team to confirm that all personal wiki logs were pushed before the deadline and that the repo was in a clean, submission-ready state.
 
 ---

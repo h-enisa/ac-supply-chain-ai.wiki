@@ -4,6 +4,10 @@
 
 ---
 
+In Week 8, I attended the final in-person meeting at the university library where we rehearsed the full project demo. I presented the machine learning layer, covering the ARIMA demand forecasting models, the anomaly detection pipeline, and the AI Agent endpoints including priority scoring, supplier comparison, and proactive alert generation. I demonstrated live predictions using the seeded data and explained the hybrid rule-based approach used for anomaly classification. All ML code was finalized and confirmed working in the merged main branch before the session. Wrapping up the project with a live demo rehearsal gave the team a clear picture of how the ML components tie into the rest of the system, and I am satisfied with the accuracy and reliability of the final models.
+
+---
+
 During Week 7, I retrained the ARIMA forecasting models using the updated seed data provided by Sabina, which improved per-category demand prediction accuracy. I ran a full evaluation of the models and documented the performance metrics in the wiki. I also reviewed the anomaly detection logic in inference.py to confirm that the hybrid rule-based approach was functioning correctly with the latest data, and made a minor threshold adjustment for the electronics category based on the new records. All AI Agent endpoints in ml.py were tested end-to-end — including priority scoring, supplier comparison, and proactive alerts — and confirmed working before the final merge. I pushed my branch and completed my personal wiki log for the full project.
 
 ---

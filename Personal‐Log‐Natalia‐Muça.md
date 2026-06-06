@@ -4,6 +4,10 @@
 
 ---
 
+For the final Week 8 meeting, I attended the in-person session at the university library where we conducted a full live rehearsal of the project demo. I presented the authentication module during the run-through, demonstrating the JWT login flow, token refresh logic, and protected endpoint responses. I confirmed that all my code was finalized, tested, and merged into main with no outstanding issues. I also reviewed my personal wiki log one last time to ensure it accurately reflected my contributions across all phases of the project. Participating in this final meeting as a team reinforced how well our individual components came together into a cohesive and functional system.
+
+---
+
 In Week 7, I finalized the authentication module by addressing JWT token refresh edge cases that were identified during integration testing. I added handling for expired token scenarios and ensured that protected endpoints return clear error responses when authorization fails. I also wrote additional tests for the login, logout, and token refresh endpoints to improve coverage before the final submission. After completing the code, I pushed my changes to my feature branch and submitted my personal wiki log documenting the work done across all phases of the project, including the challenges faced with token validation and how they were resolved.
 
 ---

@@ -4,6 +4,10 @@
 
 ---
 
+Week 8 was our final in-person meeting, held at the university library. I presented the database layer during the demo rehearsal, covering the full schema, the SQLAlchemy models, and the seed data setup. I walked through the relationships between tables and demonstrated how the seed records support both the ML training pipeline and the anomaly detection logic. All my files were finalized, validated, and pushed to the repository before the meeting. Attending this session in person was a great opportunity to see how all parts of the system connected end-to-end, and it gave me confidence that our database design held up well across every feature built on top of it.
+
+---
+
 This week I completed the final validation of the database schema, confirming that all foreign key relationships and constraints were correctly defined in models.py. I added three additional seed records to seed_db.py to improve the training data coverage for the ML models, including one extra anomalous order entry to strengthen the anomaly detection testing. I verified that all seeded data ran cleanly against the updated schema without errors. I also wrote my personal wiki log summarizing my contributions to the database design and seeding across all project phases, and pushed all final changes to my feature branch for the team leader to review and merge.
 
 ---
